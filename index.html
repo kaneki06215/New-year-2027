@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#170d24">
+<title>A Little New Year Surprise ♡</title>
+<style>
+:root{--pink:#ff83b8;--pink2:#ffc2dc;--cream:#fff0f6;--night:#170d24;--glass:rgba(255,255,255,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--cream);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 15% 15%,#57254f 0,transparent 38%),radial-gradient(ellipse at 85% 30%,#382052 0,transparent 35%),linear-gradient(145deg,#100b1b,#25122e 55%,#100b1b);min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.35;background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 90px 80px,#ffd7e9,transparent),radial-gradient(2px 2px at 160px 140px,#fff,transparent);background-size:210px 180px;z-index:0}
+main{position:relative;z-index:1}.topbar{display:flex;justify-content:space-between;align-items:center;padding:18px clamp(18px,5vw,64px);max-width:1200px;margin:auto}.brand{letter-spacing:2px;color:#ffc1dc;font-size:14px}.pill{border:1px solid #ffacd0;background:#ffffff12;color:#ffe6f0;padding:10px 15px;border-radius:99px;cursor:pointer}
+.hero{min-height:88vh;display:grid;place-items:center;text-align:center;padding:35px 20px 70px;position:relative}.hero-inner{max-width:850px}.eyebrow{color:#ffacd0;letter-spacing:4px;text-transform:uppercase;font:12px Arial,sans-serif}.hero h1{font-size:clamp(48px,10vw,105px);line-height:.95;margin:20px 0 12px;font-weight:normal;text-shadow:0 0 28px #ff78b477}.hero h1 span{display:block;color:#ff8fbd;font-style:italic}.sub{font-size:clamp(17px,3vw,23px);color:#ffe0ed;line-height:1.6}.countdown{display:flex;gap:12px;justify-content:center;margin:30px auto}.timebox{min-width:72px;padding:13px 12px;border:1px solid #ffacd055;background:#ffffff0c;border-radius:16px;backdrop-filter:blur(8px)}.timebox b{display:block;font: bold 27px Arial;color:#ffc0dc}.timebox small{font:10px Arial;letter-spacing:2px;color:#dcb9d0}.primary{border:0;border-radius:999px;padding:15px 25px;background:linear-gradient(110deg,#ff78ae,#d96aff);color:white;font-weight:bold;font-size:15px;box-shadow:0 0 30px #f66ab866;cursor:pointer;transition:.2s}.primary:hover{transform:translateY(-3px);filter:brightness(1.1)}.hint{font:12px Arial;color:#d9bad1;margin-top:14px}
+section{max-width:1000px;margin:0 auto;padding:65px 22px}.section-title{text-align:center;font-size:clamp(30px,5vw,48px);font-weight:normal;margin:0 0 12px}.section-lead{text-align:center;color:#e6c6d8;line-height:1.7;margin:0 auto 30px;max-width:620px}.gift-wrap{text-align:center}.gift{width:170px;height:140px;margin:35px auto 24px;position:relative;cursor:pointer;filter:drop-shadow(0 10px 25px #ff6aa855);animation:bob 2.5s ease-in-out infinite}.gift .box{position:absolute;bottom:0;left:15px;width:140px;height:100px;background:linear-gradient(120deg,#ff78ad,#c94d91);border-radius:8px}.gift .lid{position:absolute;left:5px;top:22px;width:160px;height:32px;background:linear-gradient(100deg,#ffc0dc,#ff80b5);border-radius:7px;z-index:2;transition:.5s}.gift .ribbon{position:absolute;left:75px;bottom:0;width:22px;height:100px;background:#ffe1ee;z-index:1}.gift .bow{position:absolute;top:0;left:65px;width:40px;height:30px;border:9px solid #ffd4e7;border-radius:50% 50% 10% 50%;transform:rotate(25deg);z-index:3}.gift.open .lid{transform:translateY(-55px) rotate(-13deg);opacity:.7}.reveal{display:none;max-width:650px;margin:25px auto 0;padding:28px;border:1px solid #ffb4d266;border-radius:22px;background:#ffffff0d;line-height:1.9;color:#ffe7f0}.reveal.show{display:block;animation:fade .8s ease}.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}.glass{background:var(--glass);border:1px solid #ffc1dc33;border-radius:22px;padding:22px;backdrop-filter:blur(10px)}.photo{aspect-ratio:4/3;border-radius:15px;background:linear-gradient(135deg,#6c315e,#2a1c40);display:grid;place-items:center;overflow:hidden;color:#ffd4e6;font:13px Arial;text-align:center}.photo img{width:100%;height:100%;object-fit:cover}.photo-tools{text-align:center;margin:20px 0}.photo-tools input{max-width:100%;color:#fbe6f0}.letter{max-width:700px;margin:auto;text-align:center;background:linear-gradient(145deg,#fff0f6,#ffd6e8);color:#65344f;padding:clamp(25px,6vw,55px);border-radius:8px 28px 8px 28px;box-shadow:0 15px 50px #0004;position:relative}.letter:before{content:"♡";font-size:35px;color:#e66c9f}.letter p{line-height:1.9;font-size:17px}.letter .sign{font-style:italic;font-size:24px;color:#c94d91}.edit-note{font:12px Arial;color:#e9c8da;text-align:center;margin-top:15px}.footer{text-align:center;padding:50px 20px 65px;color:#d8b4cb}.heart{position:fixed;bottom:-30px;z-index:0;pointer-events:none;animation:floatUp linear forwards;color:#ff91bd;text-shadow:0 0 12px #ff7eae}.spark{position:absolute;border-radius:50%;background:#fff3fb;box-shadow:0 0 10px #fff;animation:twinkle 2s infinite alternate}
+@keyframes bob{50%{transform:translateY(-12px)}}@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}@keyframes floatUp{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}@keyframes twinkle{to{opacity:.2;transform:scale(.5)}}
+@media(max-width:520px){.countdown{gap:6px}.timebox{min-width:61px;padding:10px 7px}.timebox b{font-size:22px}.topbar{padding:15px}.hero{min-height:82vh}}
+</style>
+</head>
+<body>
+<main>
+<header class="topbar"><div class="brand">A LITTLE SURPRISE ♡</div><button class="pill" id="musicBtn" aria-label="Toggle music">♫ Music: Off</button></header>
+<div class="hero">
+ <div class="hero-inner">
+  <div class="eyebrow">A new year • A new chapter • A little more magic</div>
+  <h1>Happy New Year <span>2027 ♡</span></h1>
+  <p class="sub">To someone who makes ordinary moments feel a little more special.<br>May this year bring you endless reasons to smile.</p>
+  <div class="countdown" aria-label="Countdown to 2027">
+   <div class="timebox"><b id="days">--</b><small>DAYS</small></div><div class="timebox"><b id="hours">--</b><small>HOURS</small></div><div class="timebox"><b id="minutes">--</b><small>MINUTES</small></div><div class="timebox"><b id="seconds">--</b><small>SECONDS</small></div>
+  </div>
+  <button class="primary" onclick="document.getElementById('surprise').scrollIntoView({behavior:'smooth'})">There's a little surprise for you ↓</button>
+  <div class="hint">Made with a little extra love by Yash</div>
+ </div>
+</div>
+<section id="surprise">
+ <h2 class="section-title">A gift, just for you 🎁</h2><p class="section-lead">Some surprises are better when you open them yourself. Tap the gift and see what's inside.</p>
+ <div class="gift-wrap"><div class="gift" id="gift" role="button" tabindex="0" aria-label="Open gift"><div class="bow"></div><div class="lid"></div><div class="box"></div><div class="ribbon"></div></div><button class="primary" id="openGift">Tap to open ♡</button>
+ <div class="reveal" id="giftMessage"><h3>Surprise! 💗</h3><p>Wishing you 12 months of happiness, 52 weeks of laughter and 365 days of beautiful little moments. May every new beginning bring you closer to everything your heart wishes for.</p><p>And hey… never forget how special you are. ♡</p></div></div>
+</section>
+<section>
+ <h2 class="section-title">Little moments 📸</h2><p class="section-lead">Add your favourite pictures here. Choose multiple photos from your device and they'll appear in this gallery.</p>
+ <div class="photo-tools"><input id="photoInput" type="file" accept="image/*" multiple></div>
+ <div class="card-grid" id="gallery"><div class="glass"><div class="photo">Your favourite memory goes here ♡</div><p style="text-align:center;color:#e8c4d8">A little moment to remember</p></div><div class="glass"><div class="photo">Add a photo to make this yours ✨</div><p style="text-align:center;color:#e8c4d8">More memories, more smiles</p></div><div class="glass"><div class="photo">Every picture tells a story 💗</div><p style="text-align:center;color:#e8c4d8">A collection of happy days</p></div></div>
+</section>
+<section>
+ <h2 class="section-title">A little letter for you 💌</h2><p class="section-lead">A few words from the heart.</p>
+ <div class="letter"><p>Dear special someone,</p><p>As this new year begins, I hope life surprises you in the loveliest ways. I hope you find joy in small things, courage for new adventures, and people who remind you how wonderful you are.</p><p>Thank you for being someone worth celebrating. Here's to fresh beginnings, beautiful memories, silly laughs and countless reasons to smile.</p><p>May 2027 be gentle with you and full of magic. ♡</p><div class="sign">With love,<br>Yash ♡</div></div>
+ <div class="edit-note">You can personalise this letter by editing the text in index.html before publishing.</div>
+</section>
+<div class="footer">Here's to a beautiful 2027 ✨<br><span style="color:#ff9dc4">Made with ♡ by Yash</span></div>
+</main>
+<script>
+// Countdown to the start of 2027 (local device time).
+const target = new Date(2027,0,1,0,0,0).getTime();
+function tick(){let d=Math.max(0,target-Date.now());const vals=[Math.floor(d/86400000),Math.floor(d/3600000)%24,Math.floor(d/60000)%60,Math.floor(d/1000)%60];['days','hours','minutes','seconds'].forEach((id,i)=>document.getElementById(id).textContent=String(vals[i]).padStart(2,'0'));if(d===0)document.querySelector('.sub').textContent='The new year is here! Wishing you a magical 2027 ♡';}
+tick();setInterval(tick,1000);
+const gift=document.getElementById('gift'),giftMessage=document.getElementById('giftMessage');
+function openGift(){gift.classList.add('open');giftMessage.classList.add('show');document.getElementById('openGift').textContent='A little wish for you ♡';burstHearts(16)}
+gift.addEventListener('click',openGift);gift.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift()}});document.getElementById('openGift').addEventListener('click',openGift);
+function burstHearts(n=1){for(let i=0;i<n;i++){const h=document.createElement('div');h.className='heart';h.textContent=['♥','♡','✦','💗'][Math.floor(Math.random()*4)];h.style.left=Math.random()*100+'vw';h.style.fontSize=(14+Math.random()*22)+'px';h.style.animationDuration=(5+Math.random()*5)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),10500)}}
+setInterval(()=>burstHearts(1),850);
+// Browser audio is generated locally; tap Music to start/stop. No external track required.
+let audioCtx=null,oscillators=[],musicOn=false;
+function startMusic(){const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;audioCtx=new AC();const notes=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46];let i=0;function play(){if(!musicOn||!audioCtx)return;const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.value=notes[i++%notes.length];g.gain.setValueAtTime(.0001,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.045,audioCtx.currentTime+.08);g.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.48);o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+.5);setTimeout(play,520)}play();}
+document.getElementById('musicBtn').addEventListener('click',async()=>{musicOn=!musicOn;document.getElementById('musicBtn').textContent='♫ Music: '+(musicOn?'On':'Off');if(musicOn){startMusic()}else if(audioCtx){await audioCtx.close();audioCtx=null}});
+document.getElementById('photoInput').addEventListener('change',e=>{const files=[...e.target.files];if(!files.length)return;const gallery=document.getElementById('gallery');gallery.innerHTML='';files.forEach(file=>{if(!file.type.startsWith('image/'))return;const url=URL.createObjectURL(file),card=document.createElement('div');card.className='glass';const frame=document.createElement('div');frame.className='photo';const img=document.createElement('img');img.src=url;img.alt='A favourite memory';frame.appendChild(img);const caption=document.createElement('p');caption.style.cssText='text-align:center;color:#e8c4d8';caption.textContent=file.name.replace(/\.[^.]+$/,'');card.append(frame,caption);gallery.appendChild(card)})});
+</script>
+</body></html>
